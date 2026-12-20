@@ -1,5 +1,4 @@
-{
-  "proposed_readme": "# Health and Fitness App
+# Health and Fitness App
 
 ## Overview
 This Health and Fitness App is designed to assist users in tracking their workouts, calculating calories, and monitoring their fitness progress. Built using Flask for the backend and HTML/CSS/JavaScript for the frontend, the application provides an interactive user experience with various features including workout plans, calorie calculation, and progress tracking.
@@ -78,58 +77,5 @@ flowchart TD
 | Configuration            | missing  | No configuration files found.                  |
 | API & Endpoints          | ok      | API endpoints are defined and functional.     |
 | README Sync              | missing  | Existing README.md is missing; new content added.",  
-  "mermaid_code": "flowchart TD
-    A[User / Client] --> B[Web Frontend]
-    B -->|Interacts with| C[Backend API]
-    C -->|Fetches data from| D[Database / Storage]
-",
-  "mermaid_high_level": "flowchart LR
-    User / Client --> Web Frontend
-    Web Frontend --> Backend API
-    Backend API --> Database / Storage
-",
-  "mermaid_detailed": "flowchart TD
-    subgraph Client_UI
-        A[Home<br/>index.html] -->|navigates to| B[Calorie Calculator<br/>calorie.html]
-        A -->|navigates to| C[Workout Plans<br/>workout.html]
-        A -->|navigates to| D[Progress Tracker<br/>progress.html]
-        A -->|navigates to| E[Premium<br/>premium.html]
-    end
-    subgraph API_Layer
-        F[Backend API<br/>app.py] -->|handles requests| G[Chat Endpoint<br/>/chat]
-    end
-    subgraph Core_Modules
-        H[Calorie Logic<br/>calorie.js]
-        I[Exercise Logic<br/>exercises.js]
-        J[Progress Logic<br/>script1.js]
-    end
-    subgraph Data_Layer
-        K[Styles<br/>styles.css]
-        L[Styles<br/>styles1.css]
-    end
-    A -->|sends requests| F
-    F -->|returns data| A
-    F -->|uses| H
-    F -->|uses| I
-    F -->|uses| J
-",
-  "entrypoints": [
-    "app.py",
-    "index.html",
-    "calorie.html",
-    "workout.html",
-    "progress.html",
-    "premium.html"
-  ],
-  "integrations": [
-    "Flask",
-    "Flask-CORS"
-  ],
-  "health_report": [
-    {
-      "area": "Code Structure | Dependencies | Configuration | API & Endpoints | README Sync",
-      "status": "ok | warning | missing",
-      "detail": "Code is well-structured with clear separation of concerns."
-    }
-  ]
-}
+  
+   
