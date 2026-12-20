@@ -19,9 +19,21 @@ This Health and Fitness App is designed to assist users in tracking their workou
 ## Architecture
 ```mermaid
 flowchart TD
-    A[User / Client] --> B[Web Frontend]
-    B -->|Interacts with| C[Backend API]
-    C -->|Fetches data from| D[Database / Storage]
+  UserNode[User / Client]
+  subgraph API_Layer[BACKEND API]
+    APINode[Entrypoint<br/>app.py]
+  end
+  UserNode -->|triggers| APINode
+  subgraph Core_Layer[CORE MODULES]
+    Core0[calorie<br/>calorie.js]
+    APINode -->|dispatches| Core0
+    Core1[exercises<br/>exercises.js]
+    APINode -->|dispatches| Core1
+    Core2[script<br/>script.js]
+    APINode -->|dispatches| Core2
+    Core3[script1<br/>script1.js]
+    APINode -->|dispatches| Core3
+  end
 ```
 ### Step-by-Step Flow
 1. **User Interaction**: Users interact with the web frontend, which includes various HTML pages for workouts, calorie calculations, and progress tracking.
